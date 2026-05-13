@@ -1,0 +1,12 @@
+{
+	"/": [
+		"src/routes/+page.server.ts"
+	],
+	"/agregar": [],
+	"/login": [],
+	"/panel": [
+		"src/routes/panel/+layout.server.ts",
+		"src/routes/panel/+layout.server.ts"
+	],
+	"/principal": []
+}
